@@ -8,9 +8,18 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/24wj1a6778-arch/leet_code/tree/master/0014-longest-common-prefix) |
 | [1903-largest-odd-number-in-string](https://github.com/24wj1a6778-arch/leet_code/tree/master/1903-largest-odd-number-in-string) |
 ## Greedy
 |  |
 | ------- |
 | [1903-largest-odd-number-in-string](https://github.com/24wj1a6778-arch/leet_code/tree/master/1903-largest-odd-number-in-string) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/24wj1a6778-arch/leet_code/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/24wj1a6778-arch/leet_code/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
