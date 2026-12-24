@@ -4,6 +4,7 @@
 ## Math
 |  |
 | ------- |
+| [0509-fibonacci-number](https://github.com/24wj1a6778-arch/leet_code/tree/master/0509-fibonacci-number) |
 | [1903-largest-odd-number-in-string](https://github.com/24wj1a6778-arch/leet_code/tree/master/1903-largest-odd-number-in-string) |
 ## String
 |  |
@@ -23,4 +24,16 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/24wj1a6778-arch/leet_code/tree/master/0014-longest-common-prefix) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/24wj1a6778-arch/leet_code/tree/master/0509-fibonacci-number) |
+## Recursion
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/24wj1a6778-arch/leet_code/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/24wj1a6778-arch/leet_code/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
